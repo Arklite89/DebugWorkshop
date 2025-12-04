@@ -2,13 +2,13 @@
 
 int main()
 {
-	unsigned int size = 0;
+	int size = 0; // now signed int
 
 	int t1 = 0, t2 = 1;
 
 	std::cout << "what is the size of the series? ";
 	std::cin >> size;
-
+	// unsigned int cant be negative so this check would be true forever
 	while (size >= 0)
 	{
 		std::cout << t1 << ", ";
